@@ -15,21 +15,21 @@
                     <label for="name">Name</label>
                     <input type="text" class="form-control" id="name" name="name" required>
                     @error('name')
-                        <p class="text-danger">{{ $message }}</p>
+                        <small class="text-danger">{{ '*'.$message }}</small>
                     @enderror
                 </div>
                 <div class="form-group">
                     <label for="email">Email</label>
                     <input type="email" class="form-control" id="email" name="email" required>
                     @error('email')
-                        <p class="text-danger">{{ $message }}</p>
+                        <small class="text-danger">{{ '*'.$message }}</small>
                     @enderror
                 </div>
                 <div class="form-group">
                     <label for="message">Message</label>
                     <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
                     @error('message')
-                        <p class="text-danger">{{ $message }}</p>
+                        <small class="text-danger">{{ '*'.$message }}</small>
                     @enderror
                 </div>
                 <button type="submit" class="btn btn-primary">Create Contact</button>
